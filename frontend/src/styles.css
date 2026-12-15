@@ -1,0 +1,28 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #19332d;
+  background: #f3f5ef;
+  line-height: 1.55;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(680px, calc(100% - 32px)); margin: 8vh auto; }
+h1 { font-size: clamp(2.3rem, 8vw, 3.8rem); letter-spacing: -.05em; margin: 0 0 1rem; }
+h2 { font-size: 1.15rem; margin: 0; }
+.panel { background: white; border: 1px solid #dce4da; border-radius: 14px; padding: 1.25rem; margin-bottom: 1rem; }
+label { display: block; font-weight: 650; }
+.hint { margin: .25rem 0 .75rem; color: #456158; font-size: .92rem; }
+.form-row { display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; }
+input { flex: 1 1 230px; width: 100%; min-width: 0; }
+textarea { width: 100%; resize: vertical; padding: .65rem; border: 1px solid #aabdb3; border-radius: 8px; margin: .5rem 0; }
+input, textarea, button { font: inherit; }
+button { padding: .55rem .9rem; background: #244e41; color: white; border: 0; border-radius: 8px; cursor: pointer; }
+button:disabled { opacity: .55; cursor: default; }
+.document, .answer { overflow-wrap: anywhere; }
+.answer { white-space: pre-wrap; }
+.error { color: #952a25; }
+
+.active-document { display: flex; align-items: center; justify-content: space-between; gap: .75rem; flex-wrap: wrap; margin-top: 1rem; }
+.active-document p { margin: 0; }
+button.secondary { background: #edf2ea; color: #244e41; }
