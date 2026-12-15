@@ -25,8 +25,8 @@ In a second PowerShell terminal, start the frontend from the project folder.
 
 ```powershell
 cd frontend
-npm.cmd install
-npm.cmd run dev
+npm install
+npm run dev
 ```
 
 Open http://localhost:5173. The first upload downloads the local embedding model. The upload size limit is 20 MB.
